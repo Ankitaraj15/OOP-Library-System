@@ -24,6 +24,7 @@ It manages **Books, Audiobooks, and E-Magazines**, each with specialized behavio
 
 Here’s the sample output from running the program:
 
+<img width="802" height="541" alt="image" src="https://github.com/user-attachments/assets/53f3bd5f-6153-4c00-a8b0-f1897a7715bf" />
 
 ---
 
